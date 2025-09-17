@@ -1,5 +1,7 @@
 package tacos.web;
 
+import jakarta.validation.Valid;
+import org.springframework.validation.Errors;
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -67,5 +69,15 @@ public class DesignTacoController {
       .stream()
       .filter(x -> x.getType().equals(type))
       .collect(Collectors.toList());
+  }
+  
+  @PostMapping
+  public String processTaco(@Valid Taco taco, Errors errors, @ModelAttribute TacoOrder tacoOrder) {
+	  tacoOrder.addTaco(taco);
+	  log.info("Processing Taco: {}", taco);
+	  if (errors.hasErrors()) {
+		  return "design";
+	  }
+	  return "redirect:/orders/current";
   }
 }
