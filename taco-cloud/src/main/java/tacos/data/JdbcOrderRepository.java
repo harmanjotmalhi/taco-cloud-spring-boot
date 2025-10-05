@@ -1,0 +1,32 @@
+package tacos.data;
+
+import java.sql.Types;
+import java.util.Arrays;
+import java.util.Date;
+import java.util.List;
+import java.util.Optional;
+import org.springframework.asm.Type;
+import org.springframework.jdbc.core.JdbcOperations;
+import org.springframework.jdbc.core.PreparedStatementCreator;
+import org.springframework.jdbc.core.PreparedStatementCreatorFactory; import org.springframework.jdbc.support.GeneratedKeyHolder;
+import org.springframework.stereotype.Repository;
+import org.springframework.transaction.annotation.Transactional;
+import tacos.IngredientRef;
+import tacos.Taco;
+import tacos.TacoOrder;
+
+@Repository
+public class JdbcOrderRepository implements OrderRepository{
+
+		private JdbcOperations jdbcOperations;
+		
+		public JdbcOrderRepository(JdbcOperations jdbcOperations) {
+			this.jdbcOperations = jdbcOperations;
+		}
+
+		@Override
+		public TacoOrder save(TacoOrder order) {
+			// TODO Auto-generated method stub
+			return null;
+		}
+}

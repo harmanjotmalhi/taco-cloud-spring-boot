@@ -1,26 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <libraryInfos>
-    <libraryInfo home="C:\Users\malhi\Downloads\Spring-STS\sts-4.31.0.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916\jre" version="21.0.7"/>
-    <libraryInfo home="C:\Program Files\Amazon Corretto\jdk1.8.0_302" version="1.8.0_302">
-        <bootpath>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\resources.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\rt.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\sunrsasign.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\jsse.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\jce.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\charsets.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\jfr.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\classes"/>
-        </bootpath>
-        <extensionDirs>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\ext"/>
-            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
-        </extensionDirs>
-        <endorsedDirs>
-            <entry path="C:\Program Files\Amazon Corretto\jdk1.8.0_302\jre\lib\endorsed"/>
-        </endorsedDirs>
-    </libraryInfo>
-    <libraryInfo home="C:\Users\malhi\Downloads\Spring-STS\sts-4.31.0.RELEASE\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916" version="21.0.7">
+    <libraryInfo home="/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.macosx.aarch64_21.0.8.v20250724-1412" version="21.0.8">
         <bootpath>
             <entry path="null"/>
         </bootpath>
@@ -31,43 +11,56 @@
             <entry path="null"/>
         </endorsedDirs>
     </libraryInfo>
-    <libraryInfo home="C:\Program Files (x86)\Java\jre1.8.0_291" version="1.8.0_291">
+    <libraryInfo home="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home" version="21.0.2"/>
+    <libraryInfo home="/Users/harman/Library/Java/JavaVirtualMachines/openjdk-21.0.2/Contents/Home" version="21.0.2"/>
+    <libraryInfo home="/Users/harman/Library/Java/JavaVirtualMachines/openjdk-22/Contents/Home" version="22"/>
+    <libraryInfo home="/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.macosx.aarch64_21.0.8.v20250724-1412/jre" version="21.0.8"/>
+    <libraryInfo home="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home" version="1.8.0_412">
         <bootpath>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\resources.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\rt.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\sunrsasign.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\jsse.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\jce.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\charsets.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\jfr.jar"/>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\classes"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/resources.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/rt.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/sunrsasign.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/jsse.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/jce.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/charsets.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/jfr.jar"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/classes"/>
         </bootpath>
         <extensionDirs>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\ext"/>
-            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+            <entry path="/Users/harman/Library/Java/Extensions"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/ext"/>
+            <entry path="/Library/Java/Extensions"/>
+            <entry path="/Network/Library/Java/Extensions"/>
+            <entry path="/System/Library/Java/Extensions"/>
+            <entry path="/usr/lib/java"/>
         </extensionDirs>
         <endorsedDirs>
-            <entry path="C:\Program Files (x86)\Java\jre1.8.0_291\lib\endorsed"/>
+            <entry path="/Users/harman/Library/Java/JavaVirtualMachines/corretto-1.8.0_412/Contents/Home/jre/lib/endorsed"/>
         </endorsedDirs>
     </libraryInfo>
-    <libraryInfo home="C:\Program Files\Amazon Corretto\jre8" version="1.8.0_302">
+    <libraryInfo home="/opt/homebrew/Cellar/openjdk@17/17.0.14/libexec/openjdk.jdk/Contents/Home" version="17.0.14"/>
+    <libraryInfo home="/Users/harman/Library/Java/JavaVirtualMachines/openjdk-23.0.1/Contents/Home" version="23.0.1"/>
+    <libraryInfo home="/Users/harman/Library/Java/JavaVirtualMachines/openjdk-20/Contents/Home" version="20"/>
+    <libraryInfo home="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home" version="1.8.0_401">
         <bootpath>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\resources.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\rt.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\sunrsasign.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\jsse.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\jce.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\charsets.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\jfr.jar"/>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\classes"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/resources.jar"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/rt.jar"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/jsse.jar"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/jce.jar"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/charsets.jar"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/jfr.jar"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/classes"/>
         </bootpath>
         <extensionDirs>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\ext"/>
-            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+            <entry path="/Users/harman/Library/Java/Extensions"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/ext"/>
+            <entry path="/Library/Java/Extensions"/>
+            <entry path="/Network/Library/Java/Extensions"/>
+            <entry path="/System/Library/Java/Extensions"/>
+            <entry path="/usr/lib/java"/>
         </extensionDirs>
         <endorsedDirs>
-            <entry path="C:\Program Files\Amazon Corretto\jre8\lib\endorsed"/>
+            <entry path="/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/lib/endorsed"/>
         </endorsedDirs>
     </libraryInfo>
-    <libraryInfo home="C:\Program Files\Eclipse Adoptium\jdk-17.0.14.7-hotspot" version="17.0.14"/>
 </libraryInfos>
